@@ -5,3 +5,4 @@
 - [**WebScreens**](https://yubzs.github.io/webscreens) - <sub>A screen recorder.</sub>
 - [**Username Generator**](https://yubzs.github.io/user-gen) - <sub>Generates usernames, duh.</sub>
 - [**HTML ⇄ Base64**](https://yubzs.github.io/h-b64) - <sub>Tool that decodes HTML code encrypted into base64, or code HTML code into base64.</sub>
+- [**Randomahhchat**](https://yubzs.github.io/rac) - <sub>Online chatroom.</sub>
