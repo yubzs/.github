@@ -1,6 +1,6 @@
 # Mellow Workshop
 
-## Projects
+## Projects/Repositories
 - [**IP Logger**](https://yubzs.github.io/ip-logger) - <sub>Education site that displays your IP (Legal).</sub>
 - [**WebScreens**](https://yubzs.github.io/webscreens) - <sub>A screen recorder.</sub>
 - [**Username Generator**](https://yubzs.github.io/user-gen) - <sub>Generates usernames, duh.</sub>
